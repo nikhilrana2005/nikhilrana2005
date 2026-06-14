@@ -1,5 +1,5 @@
 # 💫 Hi 👋, NIKHIL RANA
-**A passionate DATA ANALYST || DATA SCIENTIST ||
+**ASPIRING DATA ANALYST || DATA SCIENTIST ||
 💻 Passionate about Data Analytics, AI/ML, SQL & Python**
 
 🛠️ Skills
